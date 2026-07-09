@@ -1,0 +1,28 @@
+# Environment
+.env
+venv/
+__pycache__/
+*.pyc
+
+# Database (contains your personal chat history)
+chat_history.db
+
+# Uploaded documents (personal/sensitive content)
+uploads/*
+!uploads/.gitkeep
+
+# Generated reports
+outputs/*.md
+!outputs/.gitkeep
+
+# Vector store artifacts
+vectorstore/*
+!vectorstore/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db

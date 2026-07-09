@@ -1,0 +1,25 @@
+# Core orchestration
+langgraph>=0.2.0
+langchain>=0.3.0
+langchain-google-genai>=2.0.0
+langchain-community>=0.3.0
+langchain-text-splitters>=0.3.0
+
+# Web search
+tavily-python>=0.3.0
+
+# RAG / Vector store
+faiss-cpu>=1.8.0
+tiktoken>=0.7.0
+
+# Document parsing (multi-format upload)
+python-pptx>=0.6.23
+pypdf>=4.0.0
+python-docx>=1.1.0
+
+# Utilities
+python-dotenv>=1.0.0
+pydantic>=2.0.0
+
+# UI
+streamlit>=1.40.0
